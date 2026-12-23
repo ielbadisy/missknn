@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# missknn
+# missknn <img src="man/figures/logo.png" align="right" height="139" alt="missknn hex logo: a clover in flower" />
 
 [![CRAN
 status](https://www.r-pkg.org/badges/version/missknn)](https://CRAN.R-project.org/package=missknn)
